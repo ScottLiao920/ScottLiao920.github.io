@@ -258,3 +258,19 @@
     }
   }
 }
+
+#main > .sidebar--home {
+  position: static;
+  height: auto;
+  overflow: visible;
+  padding-top: 0;
+}
+
+#main > .page:first-child,
+#main > .archive:first-child {
+  float: none;
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-inline: 0;
+}
