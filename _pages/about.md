@@ -12,6 +12,17 @@ redirect_from:
 
 I am a Ph.D. student at the College of Computing and Data Science (CCDS), Nanyang Technological University (NTU), supervised by Prof. Ke Yiping and Prof. Wei Ying. My research interests lie at the intersection of Adaptive Generative Reasoning and Reinforcement Learning, specifically applied to addressing data scarcity and computational bottlenecks in molecular retrosynthesis and material discovery.
 
+Selected research
+======
+
+{% assign highlights = site.publications | where: "category", "conferences" | sort: "date" | reverse %}
+{% for paper in highlights %}{% if paper.short_name %}
+* [**{{ paper.short_name }}**]({{ base_path }}{{ paper.url }}) · *{{ paper.conference }}*<br>
+  {{ paper.excerpt }}
+{% endif %}{% endfor %}
+
+[All publications]({{ base_path }}/publications/)
+
 Education
 ======
 * Ph.D in CCDS, NTU Singapore, 2028 (expected)
